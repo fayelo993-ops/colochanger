@@ -1,0 +1,41 @@
+/* Style général du body pour centrer le contenu */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Centrer le contenu du container */
+.container {
+    text-align: center;
+}
+
+/* Style de la boîte colorée */
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: #3498db; /* couleur par défaut */
+    margin: 20px auto;
+    border-radius: 10px;
+    transition: background-color 0.5s;
+}
+
+/* Style du bouton */
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#change-color-btn:hover {
+    background-color: #27ae60;
+}
